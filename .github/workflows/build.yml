@@ -25,13 +25,12 @@ jobs:
           cd build/SwellGlue_artefacts/Release
           ditto -c -k --keepParent VST3 ../../../package/Swell-Glue-macOS-VST3.zip
           ditto -c -k --keepParent AU ../../../package/Swell-Glue-macOS-AU.zip
-          ditto -c -k --keepParent Standalone ../../../package/Swell-Glue-macOS-Standalone.zip
       - name: Package Windows binaries
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Path package -Force
-          Compress-Archive -Path 'build/SwellGlue_artefacts/Release/VST3/*.vst3', 'build/SwellGlue_artefacts/Release/Standalone/*.exe' -DestinationPath 'package/Swell-Glue-Windows.zip'
+          Compress-Archive -Path 'build/SwellGlue_artefacts/Release/VST3/*.vst3' -DestinationPath 'package/Swell-Glue-Windows.zip'
       - uses: actions/upload-artifact@v4
         with:
           name: Swell-Glue-${{ runner.os }}
