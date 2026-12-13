@@ -1,4 +1,4 @@
-# Swell Glue — 0.1.0
+# Swell Glue — 0.2.0
 
 Compression et couleur pour les groupes de drums et d'instruments.
 Interface native basée sur la maquette Swell-audio approuvée.

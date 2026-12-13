@@ -22,7 +22,7 @@ private:
     juce::Slider glue, mix, output;
     juce::ComboBox presets;
     juce::TextButton previous{"<"},next{">"},slotA{"A"},slotB{"B"},copy{"A > B"};
-    juce::TextButton reset{"Retablir le preset"},bypass{"Bypass"},freeze{"Pause"};
+    juce::TextButton reset,bypass{"Bypass"},freeze;
     std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> ga,ma,oa;
     std::unique_ptr<juce::AudioProcessorValueTreeState::ButtonAttachment> ba;
     std::array<ScopeFrame,700> history{};
